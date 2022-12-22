@@ -3,6 +3,5 @@ Welcome to the batch-win-installer wiki!
 # Video
 https://github.com/devtee/batch-win-installer/wiki/Video
 
-# Screenshot
-
+# Screenshots
 https://github.com/devtee/batch-win-installer/wiki/Screenshots
