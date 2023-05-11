@@ -6,9 +6,6 @@
 
 ![checking-latest-versions](https://github.com/devtee/batch-win-installer/assets/41971042/80e5aac5-03fa-49d4-9b17-2ea0c103c32f)
 
-![check-if-software-installed](https://github.com/devtee/batch-win-installer/assets/41971042/03acfd21-60cb-4ca7-8b67-5ff0805a3a82)
+![check-what-software-installed](https://github.com/devtee/batch-win-installer/assets/41971042/7a440956-57d4-4d7e-80f0-db6a57dc8762)
 
-![install-and-remove-software](https://user-images.githubusercontent.com/41971042/209055540-9723e3f9-02f9-43bc-85e8-f7e7df91a0cc.png)
-
-
-
+![install-upgrade-software](https://github.com/devtee/batch-win-installer/assets/41971042/65745e1d-5c67-4d15-be03-0e1d65ee784b)
